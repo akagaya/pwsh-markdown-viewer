@@ -1,0 +1,6 @@
+# Windows 専用ツールのため、テキストはすべて CRLF で統一する
+# 特に .cmd は CRLF 必須（LF だと goto / ラベルが誤動作することがある）
+* text=auto eol=crlf
+
+# バイナリ
+*.ico binary
